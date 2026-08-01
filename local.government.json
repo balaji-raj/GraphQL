@@ -1,0 +1,589 @@
+[{
+  "_id": {
+    "$oid": "6a52276234fe0918473047fb"
+  },
+  "name": "Govt. of india",
+  "state": "Tamilnadu",
+  "country": "India",
+  "population": 85946214,
+  "isUnionTerritory": false,
+  "neigbhoringStates": [
+    {
+      "name": "Kerala"
+    },
+    {
+      "name": "Andhra Pradesh"
+    },
+    {
+      "name": "Puducherry"
+    },
+    {
+      "name": "Karnataka"
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe0918473047fc"
+  },
+  "name": "Govt. of India",
+  "state": "Andhra Pradesh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Karnataka",
+    "Telangana",
+    "Tamil Nadu",
+    "Odisha",
+    "Chhattisgarh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe0918473047fd"
+  },
+  "name": "Govt. of India",
+  "state": "Arunachal Pradesh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Assam",
+    "Nagaland"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe0918473047fe"
+  },
+  "name": "Govt. of India",
+  "state": "Assam",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Manipur",
+    "Mizoram",
+    "Tripura",
+    "Meghalaya",
+    "West Bengal"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe0918473047ff"
+  },
+  "name": "Govt. of India",
+  "state": "Bihar",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Uttar Pradesh",
+    "Jharkhand",
+    "West Bengal",
+    "Nepal"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304800"
+  },
+  "name": "Govt. of India",
+  "state": "Chhattisgarh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Telangana",
+    "Odisha",
+    "Jharkhand",
+    "Uttar Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304801"
+  },
+  "name": "Govt. of India",
+  "state": "Goa",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Maharashtra",
+    "Karnataka"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304802"
+  },
+  "name": "Govt. of India",
+  "state": "Gujarat",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Maharashtra",
+    "Dadra and Nagar Haveli and Daman and Diu"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304803"
+  },
+  "name": "Govt. of India",
+  "state": "Haryana",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Punjab",
+    "Rajasthan",
+    "Himachal Pradesh",
+    "Uttar Pradesh",
+    "Delhi"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304804"
+  },
+  "name": "Govt. of India",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Punjab",
+    "Haryana",
+    "Uttarakhand",
+    "Uttar Pradesh",
+    "Jammu and Kashmir",
+    "Ladakh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304805"
+  },
+  "name": "Govt. of India",
+  "state": "Jharkhand",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Bihar",
+    "West Bengal",
+    "Odisha",
+    "Chhattisgarh",
+    "Uttar Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304806"
+  },
+  "name": "Govt. of India",
+  "state": "Karnataka",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Goa",
+    "Maharashtra",
+    "Telangana",
+    "Andhra Pradesh",
+    "Tamil Nadu",
+    "Kerala"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304807"
+  },
+  "name": "Govt. of India",
+  "state": "Kerala",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Karnataka",
+    "Tamil Nadu"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304808"
+  },
+  "name": "Govt. of India",
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Rajasthan",
+    "Gujarat",
+    "Maharashtra",
+    "Chhattisgarh",
+    "Uttar Pradesh",
+    "Rajasthan"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304809"
+  },
+  "name": "Govt. of India",
+  "state": "Maharashtra",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Gujarat",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Telangana",
+    "Karnataka",
+    "Goa"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730480a"
+  },
+  "name": "Govt. of India",
+  "state": "Manipur",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Nagaland",
+    "Mizoram",
+    "Assam"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730480b"
+  },
+  "name": "Govt. of India",
+  "state": "Meghalaya",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Assam"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730480c"
+  },
+  "name": "Govt. of India",
+  "state": "Mizoram",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Assam",
+    "Tripura",
+    "Manipur"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730480d"
+  },
+  "name": "Govt. of India",
+  "state": "Nagaland",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Assam",
+    "Arunachal Pradesh",
+    "Manipur"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730480e"
+  },
+  "name": "Govt. of India",
+  "state": "Odisha",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "West Bengal",
+    "Jharkhand",
+    "Chhattisgarh",
+    "Andhra Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730480f"
+  },
+  "name": "Govt. of India",
+  "state": "Punjab",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Haryana",
+    "Himachal Pradesh",
+    "Rajasthan",
+    "Delhi",
+    "Jammu and Kashmir"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304810"
+  },
+  "name": "Govt. of India",
+  "state": "Rajasthan",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Punjab",
+    "Haryana",
+    "Uttar Pradesh",
+    "Madhya Pradesh",
+    "Gujarat"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304811"
+  },
+  "name": "Govt. of India",
+  "state": "Sikkim",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "West Bengal",
+    "Bhutan",
+    "Nepal"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304812"
+  },
+  "name": "Govt. of India",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neigbhoringStates": [
+    {
+      "name": "Kerala"
+    },
+    {
+      "name": "Karnataka"
+    },
+    {
+      "name": "Andhra Pradesh"
+    },
+    {
+      "name": "Puducherry"
+    }
+  ],
+  "neighboringStates": [
+    "Kerala",
+    "Karnataka",
+    "Andhra Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304813"
+  },
+  "name": "Govt. of India",
+  "state": "Telangana",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Maharashtra",
+    "Chhattisgarh",
+    "Andhra Pradesh",
+    "Karnataka"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304814"
+  },
+  "name": "Govt. of India",
+  "state": "Tripura",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Assam",
+    "Mizoram"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304815"
+  },
+  "name": "Govt. of India",
+  "state": "Uttar Pradesh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Haryana",
+    "Rajasthan",
+    "Madhya Pradesh",
+    "Chhattisgarh",
+    "Jharkhand",
+    "Bihar"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304816"
+  },
+  "name": "Govt. of India",
+  "state": "Uttarakhand",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Uttar Pradesh",
+    "Himachal Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304817"
+  },
+  "name": "Govt. of India",
+  "state": "West Bengal",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": false,
+  "neighboringStates": [
+    "Sikkim",
+    "Bihar",
+    "Jharkhand",
+    "Odisha",
+    "Assam"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304818"
+  },
+  "name": "Govt. of India",
+  "state": "Andaman and Nicobar Islands",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neigbhoringStates": []
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe091847304819"
+  },
+  "name": "Govt. of India",
+  "state": "Chandigarh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neigbhoringStates": []
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730481a"
+  },
+  "name": "Govt. of India",
+  "state": "Dadra and Nagar Haveli and Daman and Diu",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neigbhoringStates": []
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730481b"
+  },
+  "name": "Govt. of India",
+  "state": "Delhi",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neighboringStates": [
+    "Haryana",
+    "Uttar Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730481c"
+  },
+  "name": "Govt. of India",
+  "state": "Jammu and Kashmir",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neighboringStates": [
+    "Himachal Pradesh",
+    "Punjab",
+    "Ladakh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730481d"
+  },
+  "name": "Govt. of India",
+  "state": "Ladakh",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neighboringStates": [
+    "Jammu and Kashmir",
+    "Himachal Pradesh"
+  ]
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730481e"
+  },
+  "name": "Govt. of India",
+  "state": "Lakshadweep",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neigbhoringStates": []
+},
+{
+  "_id": {
+    "$oid": "6a52282b34fe09184730481f"
+  },
+  "name": "Govt. of India",
+  "state": "Puducherry",
+  "country": "India",
+  "population": 0,
+  "isUnionTerritory": true,
+  "neigbhoringStates": []
+}]
